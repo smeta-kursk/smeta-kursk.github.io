@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Смета на строительство дома за 1 день</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: Arial, Helvetica, sans-serif; color: #2b2b2b; background: #f7f7f5; line-height: 1.6; }
+  .container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  header { background: #1e3a2f; color: #fff; padding: 14px 0; }
+  header .container { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+  .logo { font-weight: bold; font-size: 20px; }
+  header a { color: #fff; text-decoration: none; font-size: 15px; }
+  .hero { background: #1e3a2f; color: #fff; padding: 60px 0 70px; }
+  .hero h1 { font-size: 34px; line-height: 1.25; margin-bottom: 16px; }
+  .hero p { font-size: 18px; color: #d7e4de; max-width: 620px; margin-bottom: 28px; }
+  .btn { display: inline-block; background: #f2a33c; color: #222; font-weight: bold; padding: 14px 34px; border-radius: 6px; text-decoration: none; border: none; font-size: 17px; cursor: pointer; }
+  .btn:hover { background: #e0932e; }
+  .btn-outline { background: transparent; color: #fff; border: 2px solid #fff; margin-left: 12px; }
+  .btn-outline:hover { background: rgba(255,255,255,0.1); }
+  section { padding: 56px 0; }
+  h2 { font-size: 26px; margin-bottom: 28px; color: #1e3a2f; }
+  .cards { display: flex; gap: 20px; flex-wrap: wrap; }
+  .card { background: #fff; border-radius: 8px; padding: 24px; flex: 1 1 260px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+  .card h3 { font-size: 18px; margin-bottom: 10px; color: #1e3a2f; }
+  .price-row { display: flex; gap: 20px; flex-wrap: wrap; align-items: stretch; }
+  .price-card { background: #fff; border-radius: 8px; padding: 28px 24px; flex: 1 1 260px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); display: flex; flex-direction: column; }
+  .price-card .price { font-size: 30px; font-weight: bold; color: #1e3a2f; margin: 10px 0; }
+  .price-card ul { list-style: none; margin: 0 0 20px; flex: 1; }
+  .price-card li { padding: 5px 0 5px 22px; position: relative; font-size: 15px; }
+  .price-card li::before { content: "\2713"; position: absolute; left: 0; color: #2e8b57; font-weight: bold; }
+  .price-card.featured { border: 2px solid #f2a33c; }
+  .tag { display: inline-block; background: #f2a33c; color: #222; font-size: 12px; font-weight: bold; padding: 3px 10px; border-radius: 12px; margin-bottom: 8px; }
+  .example { background: #fff; border-radius: 8px; padding: 20px; margin-bottom: 14px; box-shadow: 0 1px 4px rgba(0,0,0,0.06); font-size: 15px; }
+  .example b { color: #1e3a2f; }
+  form { background: #fff; border-radius: 8px; padding: 30px; box-shadow: 0 1px 6px rgba(0,0,0,0.1); max-width: 560px; margin: 0 auto; }
+  label { display: block; margin-bottom: 6px; font-size: 14px; font-weight: bold; }
+  input, select, textarea { width: 100%; padding: 11px; margin-bottom: 16px; border: 1px solid #ccc; border-radius: 5px; font-size: 15px; font-family: inherit; }
+  .note { font-size: 13px; color: #777; }
+  footer { background: #1e3a2f; color: #cfdcd6; padding: 26px 0; font-size: 14px; text-align: center; }
+  footer a { color: #fff; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="logo">СметаДом</div>
+    <a href="#order">Заказать смету</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="container">
+    <h1>Смета на строительство дома — за 1–2 дня, без «сюрпризов» в цене</h1>
+    <p>Точная смета по вашим чертежам или эскизу: материалы, работы, доставка. Вы заранее знаете, во сколько обойдётся дом, и не переплачиваете подрядчику.</p>
+    <a href="#order" class="btn">Рассчитать стоимость сметы</a>
+    <a href="#price" class="btn btn-outline">Тарифы</a>
+  </div>
+</div>
+
+<section id="why">
+  <div class="container">
+    <h2>Зачем нужна смета до начала стройки</h2>
+    <div class="cards">
+      <div class="card"><h3>Знаете реальный бюджет</h3><p>Видите полную стоимость: от фундамента до кровли, с запасом на непредвиденные расходы.</p></div>
+      <div class="card"><h3>Защита от обмана</h3><p>С сметой подрядчик не сможет «накинуть» лишнего — все объёмы и цены зафиксированы.</p></div>
+      <div class="card"><h3>Экономия на материалах</h3><p>Точные объёмы = покупаете ровно столько, сколько нужно. Без остатков и докупок втридорога.</p></div>
+      <div class="card"><h3>Понятный план работ</h3><p>Смета — это и график: что за чем строить и что закупать на каждом этапе.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="price" style="background:#efefe9;">
+  <div class="container">
+    <h2>Тарифы</h2>
+    <div class="price-row">
+      <div class="price-card">
+        <h3>Экспресс-смета</h3>
+        <div class="price">5 000 ₽</div>
+        <ul>
+          <li>Смета по укрупнённым показателям</li>
+          <li>Общая стоимость строительства</li>
+          <li>Срок — 1 день</li>
+          <li>Файл Excel + PDF</li>
+        </ul>
+        <a href="#order" class="btn" style="text-align:center;">Заказать</a>
+      </div>
+      <div class="price-card featured">
+        <div style="text-align:center;"><span class="tag">Хит</span></div>
+        <h3>Подробная смета</h3>
+        <div class="price">15 000 ₽</div>
+        <ul>
+          <li>Поэтажная детализация работ и материалов</li>
+          <li>Объёмы по каждому этапу</li>
+          <li>Стоимость материалов по актуальным ценам</li>
+          <li>Срок — 2–3 дня</li>
+          <li>Excel + PDF + консультация 1 час</li>
+        </ul>
+        <a href="#order" class="btn" style="text-align:center;">Заказать</a>
+      </div>
+      <div class="price-card">
+        <h3>Смета + контроль</h3>
+        <div class="price">от 30 000 ₽</div>
+        <ul>
+          <li>Всё из тарифа «Подробная»</li>
+          <li>Проверка смет подрядчиков</li>
+          <li>Сверка закупок с планом</li>
+          <li>Консультации на время стройки</li>
+        </ul>
+        <a href="#order" class="btn" style="text-align:center;">Заказать</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Примеры работ</h2>
+    <div class="example"><b>Дом 120 м² из газоблока, Курская область.</b> Итоговая смета — 4,8 млн ₽. Клиент сэкономил 420 000 ₽, отказавшись от завышенных объёмов в смете подрядчика.</div>
+    <div class="example"><b>Каркасный дом 96 м².</b> Экспресс-смета за 1 день: общая стоимость 2,6 млн ₽, поэтапный план закупок.</div>
+  </div>
+</section>
+
+<section id="order" style="background:#1e3a2f;">
+  <div class="container">
+    <h2 style="color:#fff; text-align:center;">Оставьте заявку — с вами свяжутся в течение дня</h2>
+    <form action="mailto:ВАШ_EMAIL@mail.ru" method="post" enctype="text/plain">
+      <label for="name">Ваше имя</label>
+      <input type="text" id="name" name="name" required>
+      <label for="phone">Телефон</label>
+      <input type="tel" id="phone" name="phone" required>
+      <label for="type">Тип дома</label>
+      <select id="type" name="type">
+        <option>Газобетон / кирпич</option>
+        <option>Каркасный</option>
+        <option>Брус / бревно</option>
+        <option>Ещё не решил(а)</option>
+      </select>
+      <label for="area">Площадь дома, м²</label>
+      <input type="text" id="area" name="area" placeholder="Например: 100">
+      <label for="comment">Комментарий</label>
+      <textarea id="comment" name="comment" rows="3" placeholder="Эскиз, чертёж, ссылки — что есть"></textarea>
+      <button type="submit" class="btn" style="width:100%;">Отправить заявку</button>
+      <p class="note">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>СметаДом · Составление смет на строительство домов</p>
+    <p>Телефон: <a href="tel:+79000000000">+7 900 000-00-00</a> · Email: <a href="mailto:ВАШ_EMAIL@mail.ru">ВАШ_EMAIL@mail.ru</a></p>
+    <p>Курск и Курская область · работаю по всей России онлайн</p>
+  </div>
+</footer>
+
+</body>
+</html>
